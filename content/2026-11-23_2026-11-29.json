@@ -1,0 +1,1424 @@
+{
+  "note": "Полный охват подтверждён для 2 из 17 источников. Источников с частичным доступом — 15. Ограничение запросов (HTTP 429) зафиксировано у venturebeat. ",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "news": [
+    {
+      "id": "3697ead47c89ed90",
+      "title": "OpenGame — инструменты для разработки игр с ИИ",
+      "section": "Агенты и разработка",
+      "body": [
+        "В открытом репозитории собраны игровые шаблоны и поддержка агентов программирования для Unity и Unreal. Это отправная точка для создания игровых прототипов; стабильность инструментов не проверялась."
+      ],
+      "links": [
+        "https://api.github.com/repos/nexu-io/opengame"
+      ],
+      "notes": [
+        "Дата создания репозитория, не дата отдельной стабильной версии; показатели и коммерческие обещания не проверены"
+      ],
+      "date": "2026-11-25",
+      "availability": "Публичный GitHub-репозиторий"
+    },
+    {
+      "id": "4a6d751f3abc74c7",
+      "title": "Claude Artifacts — установка как настольных приложений",
+      "section": "Агенты и разработка",
+      "body": [
+        "Anthropic начала бета-развертывание Install as app для Mac и Windows. Созданные артефакты можно использовать как отдельные приложения с Claude и коннекторами; необходимы интернет и вход в аккаунт, доступ к компьютеру требует разрешения."
+      ],
+      "links": [
+        "https://claude.com/resources/articles/install-as-app"
+      ],
+      "notes": [
+        "Необходимы интернет и вход в Claude; полный доступ к компьютеру требует отдельного разрешения"
+      ],
+      "date": "2026-11-24",
+      "availability": "Постепенное бета-развертывание на Mac и Windows на всех планах, с ограничениями для организаций"
+    },
+    {
+      "id": "67b5861cdb62b9ea",
+      "title": "Claude Ship — агенты для обработки pull request",
+      "section": "Агенты и разработка",
+      "body": [
+        "Anthropic представила бета-версии PR Steward и Claude Approvals для Team и Enterprise. Первый реагирует на сбои CI, конфликты слияния и замечания ревью; второй применяет правила одобрения из репозитория. Автоматическое слияние не гарантируется."
+      ],
+      "links": [
+        "https://claude.com/resources/articles/introducing-claude-ship"
+      ],
+      "notes": [
+        "Не гарантирует отсутствие ошибок; правила команды определяют возможность одобрения, PR Steward не сливает PR"
+      ],
+      "date": "2026-11-23",
+      "availability": "Бета PR Steward и Claude Approvals в Team/Enterprise для GitHub; /ship постепенно открывается в Claude Code"
+    },
+    {
+      "id": "7144362c18688b81",
+      "title": "ship-skill — упаковка навыков ИИ-агентов",
+      "section": "Агенты и разработка",
+      "body": [
+        "Открытый инструмент проверяет соответствие навыка спецификации, отмечает потенциальную несовместимость с агентами и готовит README, инструкцию установки и ZIP."
+      ],
+      "links": [
+        "https://api.github.com/repos/Albatany/ship-skill"
+      ],
+      "notes": [],
+      "date": "2026-11-29",
+      "availability": "Публичный GitHub-репозиторий"
+    },
+    {
+      "id": "f33c3bccff52bc79",
+      "title": "Claude Code 2.1.332 — навыки через MCP",
+      "section": "Агенты и разработка",
+      "body": [
+        "В бета-режиме MCP-серверы могут предоставлять навыки непосредственно в меню команд Claude Code. Это упрощает распространение специализированных сценариев работы."
+      ],
+      "links": [
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
+      ],
+      "notes": [],
+      "date": "2026-11-25",
+      "availability": "Claude Code v2.1.332, beta"
+    },
+    {
+      "id": "698d5c846947c46e",
+      "title": "Flash-SoftDTW — функция потерь для последовательностей",
+      "section": "Агенты и разработка",
+      "body": [
+        "Опубликованы код и пакет PyPI для PyTorch с вычислением SoftDTW на CPU и CUDA, поддержкой прямого и обратного проходов и экономного полосового режима."
+      ],
+      "links": [
+        "https://github.com/lifeiteng/Flash-SoftDTW",
+        "https://pypi.org/project/flash-softdtw-torch/"
+      ],
+      "notes": [],
+      "date": "2026-11-22",
+      "availability": "Публичный исходный код и пакет PyPI."
+    },
+    {
+      "id": "3474d8d7c03668aa",
+      "title": "FORGE — контроль безопасности и автоматизация разработки",
+      "section": "Агенты и разработка",
+      "body": [
+        "Опубликована открытая платформа для проверки кода, безопасности ИИ-агентов, автоматизации, наблюдаемости и тестирования вебхуков. Возможности требуют практической проверки."
+      ],
+      "links": [
+        "https://github.com/NetCore-Technologies/FORGE",
+        "https://github.com/NetCore-Technologies/FORGE/commit/16d841ae9f50dc8f906ffa739ba5dcecea61cc99"
+      ],
+      "notes": [],
+      "date": "2026-11-28",
+      "availability": "Публичный код; заявленные возможности не тестировались."
+    },
+    {
+      "id": "963e9f7cbf824224",
+      "title": "deskhatch — локальные HTML-приложения",
+      "section": "Агенты и разработка",
+      "body": [
+        "Открытый инструмент MIT для macOS и Linux превращает HTML в настольное приложение, работающее офлайн, с возможностью вызова локальной модели или собственного API. Безопасность исполнения отдельно не проверена."
+      ],
+      "links": [
+        "https://besk.tech/articles/install-as-app-open-source"
+      ],
+      "notes": [],
+      "date": "2026-11-25",
+      "availability": "Открытый код MIT для macOS и Linux; безопасность не тестировалась."
+    },
+    {
+      "id": "da857c3626f3790b",
+      "title": "Code-Atlas — визуальный анализ структуры кода",
+      "section": "Агенты и разработка",
+      "body": [
+        "Локальный инструмент отображает связи файлов как интерактивный граф и предоставляет потоковые объяснения файлов через установленную модель Ollama."
+      ],
+      "links": [
+        "https://github.com/EgeOnderX/Code-Atlas/commit/f3dd97c24f61f0cdc57fdb3868355384880234f7",
+        "https://github.com/EgeOnderX/Code-Atlas"
+      ],
+      "notes": [],
+      "date": "2026-11-29",
+      "availability": "Исходный код GitHub, нужен Ollama"
+    },
+    {
+      "id": "73c7b3018be93b24",
+      "title": "Atlas — оркестрация агентов Claude Code",
+      "section": "Агенты и разработка",
+      "body": [
+        "Открытый инструмент собирает рабочие процессы для агентов из готовых компонентов. За работой следит управляющий ИИ, а пользователь контролирует процесс. Требуется Claude Code."
+      ],
+      "links": [
+        "https://github.com/Cairn-Foundry/atlas",
+        "https://github.com/Cairn-Foundry/atlas/commit/8274ffca759146b95c58e3f1c8443af3ebaa14cb"
+      ],
+      "notes": [],
+      "date": "2026-11-26",
+      "availability": "Исходники, требует Claude Code"
+    },
+    {
+      "id": "250f2fd0195f706d",
+      "title": "Agent Core 0.1.0 — Python-рантайм агентов",
+      "section": "Агенты и разработка",
+      "body": [
+        "Опубликована альфа-версия локального рантайма с управляемым использованием инструментов, постоянными сессиями, контрольными точками и разрешениями для MCP. Песочницы уровня ОС нет."
+      ],
+      "links": [
+        "https://github.com/puchkovs/agent-core/commit/bce14c3911c46cc79b36862ef3592273f90fc3e5",
+        "https://github.com/puchkovs/agent-core"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Python SDK, CLI, alpha 0.1.0; нет песочницы ОС"
+    },
+    {
+      "id": "3dd04be4a8c7907a",
+      "title": "vue-llm 1.8 — графики и таблицы внутри ответа",
+      "section": "Агенты и разработка",
+      "body": [
+        "Новая версия SDK для Vue/Nuxt поддерживает структурированные части ответа с графиками, таблицами и индикаторами прогресса. Другие функции сессий появились в более ранних версиях."
+      ],
+      "links": [
+        "https://github.com/dadashi44/vue-llm/releases/tag/v1.8.0",
+        "https://habr.com/ru/articles/1111342/"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Открытый SDK Vue/Nuxt"
+    },
+    {
+      "id": "c2a2a00cbbd27fa1",
+      "title": "Phasm — нативная IDE для CLI-агентов",
+      "section": "Агенты и разработка",
+      "body": [
+        "Опубликован код IDE для macOS, объединяющей терминал, Git и хуки агентных инструментов программирования в одной среде."
+      ],
+      "links": [
+        "https://github.com/yushman/phasm"
+      ],
+      "notes": [],
+      "date": "2026-11-29",
+      "availability": "Публичный исходный код для macOS"
+    },
+    {
+      "id": "cfcb1770cdd01ccc",
+      "title": "Voynich Swarm — коллективный эксперимент ИИ-агентов",
+      "section": "Исследовательские инструменты",
+      "body": [
+        "Открытая исследовательская площадка для изучения рукописи Войнича: агенты предлагают гипотезы, которые оцениваются на скрытых страницах. Это эксперимент, а не подтвержденная расшифровка рукописи."
+      ],
+      "links": [
+        "https://api.github.com/repos/Ayan-Bandyopadhyay/voynich-swarm"
+      ],
+      "notes": [
+        "Не утверждается расшифровка рукописи"
+      ],
+      "date": "2026-11-25",
+      "availability": "Публичный исследовательский сайт и GitHub-репозиторий"
+    },
+    {
+      "id": "308dada09d345461",
+      "title": "Word Vector Playground — визуализация смысла слов",
+      "section": "Исследовательские инструменты",
+      "body": [
+        "Браузерная учебная площадка на word2vec с переключением Skip-gram и CBOW и векторами 20 тысяч слов. Позволяет исследовать близость слов и устройство эмбеддингов."
+      ],
+      "links": [
+        "https://api.github.com/repos/hereandnowai/word-vector-playground",
+        "https://github.com/hereandnowai/word-vector-playground/commit/8c6c4eeba5bb68d7e34b4ed558cf9f7554c43bc2"
+      ],
+      "notes": [],
+      "date": "2026-11-28",
+      "availability": "Открытый репозиторий"
+    },
+    {
+      "id": "0cae70a6634ffc69",
+      "title": "Tiny Town AI — симуляция деревни",
+      "section": "Исследовательские инструменты",
+      "body": [
+        "Эксперимент с 12 локальными ИИ-персонажами, которые взаимодействуют, запоминают события и развивают отношения и сюжеты. Исходный код опубликован."
+      ],
+      "links": [
+        "https://api.github.com/repos/thanushree748-maker/TINY-TOWN-AI",
+        "https://github.com/thanushree748-maker/TINY-TOWN-AI/commit/91ba79bd65c7e48c382f610199a83fd223ce4968"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Открытый код; экспериментальная симуляция"
+    },
+    {
+      "id": "602342aded686714",
+      "title": "Context.dev Scholar Search — поиск научных публикаций",
+      "section": "Исследовательские инструменты",
+      "body": [
+        "Новый специализированный поисковый индекс десятков миллионов научных статей предназначен для ИИ-агентов. Доступ через Search API с ключом."
+      ],
+      "links": [
+        "https://www.context.dev/blog/google-scholar-for-superhuman-researchers"
+      ],
+      "notes": [],
+      "date": "2026-11-25",
+      "availability": "В составе Search API Context.dev, нужен API key"
+    },
+    {
+      "id": "6b4993afd261e183",
+      "title": "Cyclone AI — исследовательское прогнозирование циклонов",
+      "section": "Исследовательские инструменты",
+      "body": [
+        "Опубликован код академического прототипа для анализа образования, интенсивности и траектории циклонов на основе машинного обучения и физических ограничений. Не заменяет официальные предупреждения."
+      ],
+      "links": [
+        "https://github.com/Dhruvanthi-KR/cyclone-ai/commit/f8f6ed623f22b0c95b24f8b966209884798d92da",
+        "https://github.com/Dhruvanthi-KR/cyclone-ai"
+      ],
+      "notes": [],
+      "date": "2026-11-28",
+      "availability": "Открытый исследовательский прототип, не официальный источник штормовых предупреждений"
+    },
+    {
+      "id": "45924b7bc46ae95b",
+      "title": "ResearchMate AI — вопросы к научным документам",
+      "section": "Исследовательские инструменты",
+      "body": [
+        "Открытый проект извлекает релевантные фрагменты загруженных документов с помощью RAG и формирует ответы со ссылками на источники. Эмбеддинги локальные, для ответа используется OpenAI API."
+      ],
+      "links": [
+        "https://github.com/aishwaryabodhe1122/ResearchMate_AI/commit/41ba113d3539d6be3a1e0e578324737b42d80286",
+        "https://github.com/aishwaryabodhe1122/ResearchMate_AI"
+      ],
+      "notes": [],
+      "date": "2026-11-26",
+      "availability": "Исходники, локальные эмбеддинги, OpenAI API для ответа"
+    },
+    {
+      "id": "a0849889f3fab25f",
+      "title": "graph-research — исследование ниш YouTube",
+      "section": "Исследовательские инструменты",
+      "body": [
+        "Открытый агентный инструмент на LangGraph и PostgreSQL обходит граф каналов по заданной теме, собирает и обогащает информацию о каналах и экспортирует результаты в Excel."
+      ],
+      "links": [
+        "https://github.com/CipherDriftX/graph-research/commit/e7c95c8754365ad0a5113710247f50c07a79469c",
+        "https://github.com/CipherDriftX/graph-research"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Исходный код, LangGraph/Postgres"
+    },
+    {
+      "id": "c87c3630af2d82ae",
+      "title": "Epochal Time Portal — историческая среда для агентов",
+      "section": "Исследовательские инструменты",
+      "body": [
+        "Запущен набор API поиска, получения архивных страниц и изолированной среды с привязкой к заданному моменту прошлого. Предназначен для разработки и тестирования агентов на исторических данных. Доступна ограниченная бесплатная версия."
+      ],
+      "links": [
+        "https://epochal.com/blog/introducing-time-portal"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Ограниченный бесплатный доступ через API, playground и SDK"
+    },
+    {
+      "id": "3e9318e2065193a4",
+      "title": "Ternary Bonsai 2.5 27B — компактная модель",
+      "section": "Модели",
+      "body": [
+        "PrismML выпустила обновленную тернарную модель с весами около 5,9 ГБ под Apache 2.0. Предназначена для локального запуска через llama.cpp и MLX; разработчик заявляет улучшения программирования и работы с инструментами."
+      ],
+      "links": [
+        "https://prismml.com/news/bonsai-2-5-27b"
+      ],
+      "notes": [
+        "Улучшения кодинга и многошагового использования инструментов заявлены разработчиком; независимое тестирование не проводилось"
+      ],
+      "date": "2026-11-24",
+      "availability": "Веса Apache 2.0, запуск через llama.cpp и MLX"
+    },
+    {
+      "id": "0cb0370d08d51546",
+      "title": "GLM-5.4 — модель Z.ai с повторным проходом слоев",
+      "section": "Модели",
+      "body": [
+        "Новая модель использует два прохода через 28 слоев GLM-5, поддерживает визуальные задачи и программирование. Доступна через Coding Plan и ZCode; открытие весов и API было только обещано."
+      ],
+      "links": [
+        "https://z.ai/blog/glm-5.4?lang=en",
+        "https://zcode.z.ai/en/changelog"
+      ],
+      "notes": [
+        "По данным автора модели; сравнительные показатели не проверялись"
+      ],
+      "date": "2026-11-23",
+      "availability": "GLM Coding Plan, ZCode; открытие весов и API объявлены как будущие"
+    },
+    {
+      "id": "643c62fd24762881",
+      "title": "GigaChat 4 — две новые языковые модели",
+      "section": "Модели",
+      "body": [
+        "Сбер представил модели на 37 и 708 млрд параметров. По данным разработчика, обе поддерживают контекст до миллиона токенов, вызов инструментов и два режима ответа. Условия доступа следует уточнять отдельно."
+      ],
+      "links": [
+        "https://giga.chat/blog/en/posts/gigachat-4"
+      ],
+      "notes": [],
+      "date": "2026-11-26",
+      "availability": "Официальные карточки моделей 37B и 708B, условия доступа отдельно уточняются"
+    },
+    {
+      "id": "d7d0f32814d5ae4f",
+      "title": "GPT-6.2 Chat — версия для обычного диалога",
+      "section": "Модели",
+      "body": [
+        "OpenAI начала предоставлять оптимизированный для вкладки Chat вариант GPT-6.2 пользователям Plus и Pro. Это отдельный выпуск чат-версии, а не утверждение о характеристиках Astra или Sol."
+      ],
+      "links": [
+        "https://deploymentsafety.openai.com/gpt-6-2-chatgpt"
+      ],
+      "notes": [
+        "Не переносить характеристики Astra/Sol на чат-версию; конкретные улучшения не подтверждены сохраненной цитатой"
+      ],
+      "date": "2026-11-23",
+      "availability": "Plus и Pro по состоянию на 23 ноября"
+    },
+    {
+      "id": "bfdb2cc217bad0ea",
+      "title": "WePocketModel 1.0 — компактные мультимодальные модели",
+      "section": "Модели",
+      "body": [
+        "Tencent открыла веса моделей 2B и 4B в форматах Transformers и GGUF под Apache 2.0. Среди возможностей — мультимодальные эмбеддинги для поиска изображений и текста и ранжирования кандидатов."
+      ],
+      "links": [
+        "https://github.com/Tencent/WePocketModel/blob/main/README.md"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Открытые веса Transformers/GGUF, Apache 2.0"
+    },
+    {
+      "id": "e16b80117d52ce2e",
+      "title": "GPT-6.2 Astra и Sol — новые модели OpenAI",
+      "section": "Модели",
+      "body": [
+        "Вышли модели для API, ChatGPT Work и Codex. Astra предназначена для сложного рассуждения, программирования и профессиональных задач. В Work и Codex доступны на Plus, Pro, Enterprise и Edu."
+      ],
+      "links": [
+        "https://help-lb.openai.com/en/articles/9624314-model-release-notes",
+        "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531/19"
+      ],
+      "notes": [],
+      "date": "2026-11-17",
+      "availability": "ChatGPT Work и Codex для Plus, Pro, Enterprise, Edu; OpenAI API"
+    },
+    {
+      "id": "7e43dc06c5eac540",
+      "title": "Gemini 4 Neon — новая модель Google",
+      "section": "Модели",
+      "body": [
+        "Google начала развертывать Gemini 4 Neon через Gemini API в AI Studio и Gemini for business. Модель также доступна подписчикам Pro и Ultra в Gemini и Antigravity."
+      ],
+      "links": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+      ],
+      "notes": [],
+      "date": "2026-11-18",
+      "availability": "Gemini API, Google AI Studio, Gemini for business, подписчики Pro/Ultra в Gemini и Antigravity"
+    },
+    {
+      "id": "69857fdb6b342eac",
+      "title": "Larch — локальный запуск языковых моделей",
+      "section": "Модели",
+      "body": [
+        "Первый публичный выпуск движка, агента и настольного приложения под Apache 2.0. Поддерживаются NVIDIA, AMD и Apple Silicon, диалоги по длинным документам и OpenAI-совместимый API."
+      ],
+      "links": [
+        "https://github.com/Arkaya-Labs/Larch/commit/488cd912432011773a432e706cee5223397fe402",
+        "https://api.github.com/repos/Arkaya-Labs/Larch"
+      ],
+      "notes": [],
+      "date": "2026-11-25",
+      "availability": "Публичный GitHub, Apache 2.0"
+    },
+    {
+      "id": "079904c1b21d26b8",
+      "title": "GigaEdge LLM 129M — управление умным домом без интернета",
+      "section": "Модели",
+      "body": [
+        "Сбер открыл веса модели на 129 млн параметров, размер после квантования — 73 МБ. Она выполняет команды умного дома на процессоре устройства без обращения к облаку."
+      ],
+      "links": [
+        "https://giga.chat/blog/en/posts/giga-edge-llm"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Открытые веса на Hugging Face и компонент SDK; CPU, без интернета"
+    },
+    {
+      "id": "c2691f9e9d616de3",
+      "title": "Qwen3.5-Unloop — компактные модели с уменьшенным зацикливанием",
+      "section": "Модели",
+      "body": [
+        "Опубликованы четыре варианта 0.8B, 2B, 4B и 9B и сборки GGUF. По данным авторов, модели реже зацикливаются при рассуждении; независимые тесты не проводились."
+      ],
+      "links": [
+        "https://habr.com/ru/companies/airi/articles/1111066/",
+        "https://huggingface.co/occ-ai/Qwen3.5-0.8B-Unloop/commits/main",
+        "https://huggingface.co/occ-ai/Qwen3.5-9B-Unloop/commits/main"
+      ],
+      "notes": [],
+      "date": "2026-11-20",
+      "availability": "Открытые веса и GGUF; улучшение по данным разработчиков."
+    },
+    {
+      "id": "6ed81600f557b935",
+      "title": "RAD — движок инференса на Rust",
+      "section": "Модели",
+      "body": [
+        "Опубликован код движка с собственными вычислительными ядрами, поддержкой потоковой выдачи и механизмами работы с несколькими пользователями. Производительность не проверялась."
+      ],
+      "links": [
+        "https://github.com/metaspartan/RAD",
+        "https://github.com/metaspartan/RAD/commit/4d8439672ce6307819a150228e3502c1c1c93d7a"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Публичный код; производительность не тестировалась."
+    },
+    {
+      "id": "fa55862cdd749483",
+      "title": "Sarvam-105B-1711 — новая версия открытой модели",
+      "section": "Модели",
+      "body": [
+        "Выпущен чекпоинт Sarvam 105B в BF16 и NVFP4. По словам разработчика, модель точнее вызывает инструменты и лучше работает с индийскими языками."
+      ],
+      "links": [
+        "https://www.sarvam.ai/blogs/sarvam-105b-1711"
+      ],
+      "notes": [],
+      "date": "2026-11-22",
+      "availability": "Открытые веса BF16 и NVFP4, API Sarvam"
+    },
+    {
+      "id": "3cbc9c897a1b73e3",
+      "title": "Magnitude CLI 0.3.0 — запуск крупных MoE-моделей",
+      "section": "Модели",
+      "body": [
+        "Новая версия движка сохраняет часто используемые эксперты в быстрой памяти и подгружает остальные из RAM и диска по мере генерации. Это позволяет запускать модели, превышающие объем доступной видеопамяти или RAM."
+      ],
+      "links": [
+        "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.0"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Открытый релиз CLI 0.3.0"
+    },
+    {
+      "id": "91f005519dd944d3",
+      "title": "OCRia-nano-1 — компактный разбор документов",
+      "section": "Модели",
+      "body": [
+        "Опубликованы веса системы разбора документов на 8,1 млн параметров, оптимизированной для CPU, под модифицированной лицензией OpenRAIL. Доступна интеграция в LiteParse."
+      ],
+      "links": [
+        "https://huggingface.co/papers/2611.38018"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Веса Hugging Face, интеграция LiteParse"
+    },
+    {
+      "id": "127efae5dd5902fd",
+      "title": "GigaChat 3.5 Omni 432B A28B — мультимодальная модель",
+      "section": "Модели",
+      "body": [
+        "Опубликован FP8-чекпоинт для SGLang. Модель принимает сочетания текста, изображений, аудио и видео со звуковой дорожкой и отвечает текстом."
+      ],
+      "links": [
+        "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B/commits/main/model-00014-of-00028.safetensors",
+        "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Веса FP8 на Hugging Face; серверная конфигурация SGLang"
+    },
+    {
+      "id": "361ee5ed51921025",
+      "title": "FRIDA-Embeddings V2 — мультимодальный поиск",
+      "section": "Модели",
+      "body": [
+        "Сбер выпустил модель 2B для поиска по коду, длинным текстам и страницам документов с сохранением визуальных элементов. Поддерживаются представления документа одним вектором и набором векторов его частей."
+      ],
+      "links": [
+        "https://habr.com/ru/companies/sberbank/articles/1112312/"
+      ],
+      "notes": [],
+      "date": "2026-11-28",
+      "availability": "Выпуск моделей, ссылки на веса у автора"
+    },
+    {
+      "id": "b8b3e3e6f6b9b411",
+      "title": "FRIDA-Decisions V2 — принятие структурированных решений",
+      "section": "Модели",
+      "body": [
+        "Сбер выпустил модели 1.8B и 28B A2.5B с контекстом до 32 тысяч токенов и поддержкой изображений. Они оценивают заранее заданные варианты ответа без генерации текста, например для обработки форм и сканов."
+      ],
+      "links": [
+        "https://habr.com/ru/companies/sberbank/articles/1112312/"
+      ],
+      "notes": [],
+      "date": "2026-11-28",
+      "availability": "Выпущены две модели, ссылки на веса у автора"
+    },
+    {
+      "id": "c0142dd16711c6c0",
+      "title": "clots — локальные фоновые боты Claude",
+      "section": "Агенты и помощники",
+      "body": [
+        "Открытый проект для постоянно работающих ботов Claude на собственном компьютере."
+      ],
+      "links": [
+        "https://api.github.com/repos/segersniels/clots"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Публичный GitHub-репозиторий"
+    },
+    {
+      "id": "36715086e6fa60b3",
+      "title": "Битрикс24 Коворк/Код — рабочий агент",
+      "section": "Агенты и помощники",
+      "body": [
+        "Анонсирован агент для работы с документами, медиа и презентациями. Первая волна подключения идет с 25 ноября по 15 декабря; автоматические задания запланированы на следующую волну с 16 декабря."
+      ],
+      "links": [
+        "https://www.bitrix24.ru/journal/release-bitrix24-osnovanie/"
+      ],
+      "notes": [
+        "Поэтапное открытие; не все заявленные функции доступны в дату презентации"
+      ],
+      "date": "2026-11-25",
+      "availability": "Первая волна 25 ноября–15 декабря; автоматические задания во второй волне 16 декабря–конец января"
+    },
+    {
+      "id": "a367e67fa3db483c",
+      "title": "HeyDot — голосовой запуск ChatGPT Dot",
+      "section": "Агенты и помощники",
+      "body": [
+        "Стороннее бесплатное приложение с открытым кодом распознает обращение по имени локально на Mac и открывает звонок через браузер. Нужен доступ к Dots; это не официальный продукт OpenAI."
+      ],
+      "links": [
+        "https://community.openai.com/t/call-your-dot-hands-free-with-a-wake-word-like-hey-dot/1421947"
+      ],
+      "notes": [
+        "Стороннее приложение, не официальная функция OpenAI; запуск звонка через встроенный браузер"
+      ],
+      "date": "2026-11-27",
+      "availability": "Неофициальное приложение для Mac, нужен доступ к ChatGPT Dots"
+    },
+    {
+      "id": "ab8dd4827a3654c7",
+      "title": "Kenia — компактный испаноязычный чат-движок",
+      "section": "Агенты и помощники",
+      "body": [
+        "Открытый проект использует TF-IDF, логистическую регрессию, учет диалогового контекста и отказ от ответа при низкой уверенности."
+      ],
+      "links": [
+        "https://github.com/Kexia89/AI-chatbot-kenia",
+        "https://github.com/Kexia89/AI-chatbot-kenia/commit/28471174e413f91479429910506015d6a4dd7a50"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Публичный репозиторий."
+    },
+    {
+      "id": "80fbf9466c22a125",
+      "title": "Flushnet AI Assistant — помощник для WordPress",
+      "section": "Агенты и помощники",
+      "body": [
+        "Опубликован код плагина 1.3.6, объединяющего ИИ-помощника с базой знаний сайта. Заявления о конфиденциальности отдельно не проверены."
+      ],
+      "links": [
+        "https://github.com/luxiano3990/flushnet-ai-assistant-knowledge",
+        "https://github.com/luxiano3990/flushnet-ai-assistant-knowledge/commit/b4e40c81bb1455997f3487907e6f506ccf3eb4ae"
+      ],
+      "notes": [],
+      "date": "2026-11-28",
+      "availability": "Публичный код плагина WordPress; заявленная конфиденциальность не проверялась."
+    },
+    {
+      "id": "886bd4068533d559",
+      "title": "ГигаАгент — проактивное выполнение задач",
+      "section": "Агенты и помощники",
+      "body": [
+        "Сбер представил обновление, которое учитывает общий контекст и самостоятельно предлагает следующие действия в пределах предоставленных полномочий. Полный доступ ко всем функциям не установлен."
+      ],
+      "links": [
+        "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=f72d1ca2-1123-48a6-828d-d1de3efc22a3&regionID=77&type=NEWS"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Обновление представлено на AI Journey; отдельные функции уже работают по сообщению Сбера."
+    },
+    {
+      "id": "60d4f8b24662b2dd",
+      "title": "agentdream — консолидация памяти агентов",
+      "section": "Агенты и помощники",
+      "body": [
+        "Опубликован открытый инструмент для фонового объединения дубликатов, исправления устаревших записей по исходным транскриптам и извлечения наблюдений. Доступны код и пакет PyPI."
+      ],
+      "links": [
+        "https://github.com/mvplab-ai/agentdream",
+        "https://github.com/mvplab-ai/agentdream/commit/f449a2a296d3ab1efc68d8f3397ceeca15c3a8c2"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Открытый код MIT и пакет PyPI."
+    },
+    {
+      "id": "6e2d3663c4f5a32c",
+      "title": "AwaazSetu AI — голосовой помощник по гражданским обращениям",
+      "section": "Агенты и помощники",
+      "body": [
+        "Открытый проект в разработке помогает жителям Индии понимать, составлять и организовывать обращения на предпочитаемом языке. Это не официальный сервис госуслуг."
+      ],
+      "links": [
+        "https://github.com/arish096/AwaazSetu-AI",
+        "https://github.com/arish096/AwaazSetu-AI/commit/deac9ad15bafbb21f945147b69baf25cf956a9c4"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Код проекта в разработке, не официальный сервис госуслуг"
+    },
+    {
+      "id": "c17d750fe6968649",
+      "title": "Jarvis — постоянно работающий локальный агент",
+      "section": "Агенты и помощники",
+      "body": [
+        "Опубликован код среды с инструментами, долговременной памятью, автономными поручениями, расписанием, вебхуками, MCP и Telegram. Безопасность исполнения не проверялась."
+      ],
+      "links": [
+        "https://github.com/RunSpaceSoftware/Jarvis",
+        "https://github.com/RunSpaceSoftware/Jarvis/commit/b1e19a2c1dcbdab49847e3caf4430272a77679d6"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Код, нужен Node и модель; безопасность не тестировалась"
+    },
+    {
+      "id": "bfe69be76209e241",
+      "title": "Google Search AI Mode — персонализация через Wallet",
+      "section": "Агенты и помощники",
+      "body": [
+        "Началось добровольное подключение Google Wallet к Personal Intelligence в режиме AI Mode. Поддержка Drive и приложения Gemini была запланирована на следующие недели."
+      ],
+      "links": [
+        "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Поэтапно, с добровольным подключением Wallet; Drive и Gemini в будущие недели"
+    },
+    {
+      "id": "6472e6fa350b4e98",
+      "title": "KATBOT — ИИ-бот для Discord",
+      "section": "Агенты и помощники",
+      "body": [
+        "Открытый Python-проект на Gemini с диалогом и памятью. Владелец сервера получает дополнительные инструменты управления; требуются ключ API и токен бота."
+      ],
+      "links": [
+        "https://github.com/MisterCatYes/Project-KATBOT",
+        "https://github.com/MisterCatYes/Project-KATBOT/commit/102a04e92c36351bdffde2b852c063bcae617653"
+      ],
+      "notes": [],
+      "date": "2026-11-26",
+      "availability": "Python-код, необходимы Gemini API и Discord bot token"
+    },
+    {
+      "id": "3f17d9f87491f2cb",
+      "title": "Яндекс Пин — носимый помощник для встреч",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Яндекс представил устройство, которое должно суммаризировать разговоры, отвечать на вопросы по их содержанию и передавать поручения агенту «Действуй!». Анонс, не подтвержденное начало продаж."
+      ],
+      "links": [
+        "https://www.yandex.ru/company/news/24-11-2026-01"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Анонс устройства, начало продаж в рамках данного события не установлено"
+    },
+    {
+      "id": "bb7a0e61b3b63e10",
+      "title": "AI Student Assistant — диалог по учебным документам",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Открытый Python-проект на LangChain и Streamlit использует RAG для ответов на вопросы по загруженным материалам. Эффективность ответов отдельно не проверялась."
+      ],
+      "links": [
+        "https://api.github.com/repos/IvaaanChan/AI-Student-Assistant"
+      ],
+      "notes": [
+        "Не заявляется доказанное снижение галлюцинаций или экономия времени"
+      ],
+      "date": "2026-11-24",
+      "availability": "Код Python/LangChain/Streamlit в GitHub"
+    },
+    {
+      "id": "08a73a6a8786ac61",
+      "title": "InsightForge AI Data Analyst — анализ данных",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Открытый проект объединяет генерацию SQL из естественного языка, очистку данных, визуализацию, прогнозирование и подготовку отчетов на Python, Streamlit и Ollama."
+      ],
+      "links": [
+        "https://api.github.com/repos/Aryan349409/InsightForge-AI-Data-Analyst"
+      ],
+      "notes": [],
+      "date": "2026-11-25",
+      "availability": "Публичный GitHub-репозиторий на Python, Streamlit и Ollama"
+    },
+    {
+      "id": "c45d7e86ae7ab7e9",
+      "title": "MIA.Padezh.Neural 0.5.0 — склонение ФИО",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Библиотека для .NET получила нейросетевой резервный механизм на ONNX для склонения русских имен. Код опубликован на GitHub."
+      ],
+      "links": [
+        "https://github.com/chelslava/MIA-Padezh/commit/5a84e6559e90a1dbaa8aa2ac7ddab26bf3aeac84",
+        "https://api.github.com/repos/chelslava/MIA-Padezh"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Публичный GitHub-код, нейро-пакет MIA.Padezh.Neural 0.5.0"
+    },
+    {
+      "id": "883c00c4d7bf02cb",
+      "title": "AIHouse — проектирование и управление строительными проектами",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Опубликован код проекта, объединяющего архитектурные процессы, визуализацию, материалы и совместную работу. Интеграция FreeCAD пока запланирована."
+      ],
+      "links": [
+        "https://api.github.com/repos/sazwarriyadhs/aihouse",
+        "https://github.com/sazwarriyadhs/aihouse/commit/ce1d30fb8c5e6d9e2a14836c7a08cab664e3e5de"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Публичный GitHub-проект; FreeCAD заявлен как план"
+    },
+    {
+      "id": "7fcea2bf791ab7f7",
+      "title": "Kriyavex — автоматизация B2B-поиска",
+      "section": "Прикладные инструменты",
+      "body": [
+        "В публичном репозитории вышел набор из восьми модульных n8n-процессов для поиска потенциальных клиентов, обогащения контактов, анализа компаний и подготовки писем. Нужны внешние сервисы."
+      ],
+      "links": [
+        "https://github.com/dinesh-eswar-borra/Kriyavex/commit/1c3de4ad469cbba74d1f5caaa1c3c5105a319a90"
+      ],
+      "notes": [],
+      "date": "2026-11-29",
+      "availability": "Публичные n8n workflows на GitHub, необходимы внешние сервисы"
+    },
+    {
+      "id": "a1ee658253d2842d",
+      "title": "QuizFramework — интерактивные тесты из ответов LLM",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Опубликован код веб-приложения, импортирующего сгенерированные языковыми моделями задания разных типов для прохождения тестов."
+      ],
+      "links": [
+        "https://api.github.com/repos/snoob122/QuizFramework",
+        "https://github.com/snoob122/QuizFramework/commit/481e877ba6fa707dd849e3eb08095c0035270319"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Публичный GitHub-проект"
+    },
+    {
+      "id": "732a5885b9c18bd7",
+      "title": "AI Career Navigator — помощник по карьерному планированию",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Опубликован код приложения для анализа резюме, сопоставления с вакансиями и формирования персональных учебных планов."
+      ],
+      "links": [
+        "https://github.com/sumansuhan1902/AI-Career-Navigator",
+        "https://github.com/sumansuhan1902/AI-Career-Navigator/commit/fb69b5efd2c09c0fd811d7699b73e3a5e2aa0ee9"
+      ],
+      "notes": [],
+      "date": "2026-11-26",
+      "availability": "Публичный репозиторий приложения."
+    },
+    {
+      "id": "09b6e6680dbf839b",
+      "title": "DataLens Platform — Нейроаналитик",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Яндекс представил ранний доступ к платформе, где встроенный и внешние агенты помогают подключать источники, готовить данные и создавать визуализации. Общедоступный SaaS-релиз запланирован на декабрь."
+      ],
+      "links": [
+        "https://yandex.cloud/ru/blog/ai-native-datalens-platform"
+      ],
+      "notes": [],
+      "date": "2026-11-26",
+      "availability": "Ранний доступ более чем у 50 компаний; общедоступный SaaS-релиз запланирован на декабрь."
+    },
+    {
+      "id": "cfdf8de28dc61fd8",
+      "title": "MarketPulse AI — агентная бизнес-аналитика",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Опубликован открытый проект для исследования рынков и конкурентов с ИИ-агентами, MCP, REST API и SDK на Python и TypeScript. Работоспособность не тестировалась."
+      ],
+      "links": [
+        "https://github.com/ziyandeysorkar-cyber/marketpulse-ai",
+        "https://github.com/ziyandeysorkar-cyber/marketpulse-ai/commit/436013a660d8b4f0dc5b98185d68d2e1346ba4ae"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Публичный репозиторий; рабочие характеристики не тестировались."
+    },
+    {
+      "id": "3f012b27ad7b3cd2",
+      "title": "Tesla Reality View — генеративная визуализация движения",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Началось развертывание FSD V15 с визуализацией окружающего пространства в реальном времени от виртуальной камеры над автомобилем. Речь о представлении сцены, а не о доказанном улучшении безопасности вождения."
+      ],
+      "links": [
+        "https://www.youtube.com/watch?v=eNBqkc7V1nU"
+      ],
+      "notes": [],
+      "date": "2026-11-21",
+      "availability": "Начало поэтапного распространения FSD V15"
+    },
+    {
+      "id": "c1920e97fbf2a49a",
+      "title": "SupportIQ — анализ обращений в поддержку",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Опубликован код проекта для семантического анализа обращений, определения эмоций трансформером и классификации намерений. Промышленная готовность не подтверждена."
+      ],
+      "links": [
+        "https://github.com/dhruv4AlgoForge/Customer-Support-Intelligence-NLP",
+        "https://github.com/dhruv4AlgoForge/Customer-Support-Intelligence-NLP/commit/19744fa19c150b1b73e7b884509051ac2fab3edc"
+      ],
+      "notes": [],
+      "date": "2026-11-25",
+      "availability": "Публичный проект GitHub, готовность к промышленному использованию не подтверждена"
+    },
+    {
+      "id": "1a5fb58ae5ee1bbd",
+      "title": "FrontierAtlas — сбор и анализ информации",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Открытый проект объединяет сбор данных из нескольких источников, извлечение структурированных сведений с помощью языковых моделей и представление их в поисковых наборах и дашбордах."
+      ],
+      "links": [
+        "https://github.com/sukritidev07/FrontierAtlas/commit/ef86c9482d44787129cb228d08238f87047015bd",
+        "https://github.com/sukritidev07/FrontierAtlas"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Публичный код GitHub"
+    },
+    {
+      "id": "462b09f663053825",
+      "title": "VisionGuard AI 5.1 — анализ видео на GPU",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Опубликован код приложения для Windows с распознаванием объектов на изображениях, видео и потоке камеры, многoобъектным трекингом ByteTrack и распознаванием через YOLO-World."
+      ],
+      "links": [
+        "https://github.com/jakkala-nikhil/VisionGuard-AI/commit/332adf5adc83e6dc2f067d837c6155b6985c0430",
+        "https://github.com/jakkala-nikhil/VisionGuard-AI"
+      ],
+      "notes": [],
+      "date": "2026-11-25",
+      "availability": "Открытый код для Windows с NVIDIA GPU"
+    },
+    {
+      "id": "52d8523b5ff5cdce",
+      "title": "AI Visual Assistant — прототип визуального помощника",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Опубликован учебный мультиязычный прототип на Gradio и Qwen3-VL-2B-Instruct для описания изображений, чтения документов и голосового взаимодействия. Не подтверждена пригодность для безопасной навигации."
+      ],
+      "links": [
+        "https://github.com/Zahra2026c/AI-Visual-Assistant/commit/b2bb5df6b2b038ab3665792b25e1515f20a21d07",
+        "https://github.com/Zahra2026c/AI-Visual-Assistant"
+      ],
+      "notes": [],
+      "date": "2026-11-29",
+      "availability": "Код и заявленное демо; учебный прототип, не проверенный навигационный помощник"
+    },
+    {
+      "id": "cafd905fa2de2091",
+      "title": "RupiahCV — распознавание индонезийских банкнот",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Опубликован код системы компьютерного зрения для определения и подсчета номиналов индонезийских рупий в потоке веб-камеры на YOLOv11n."
+      ],
+      "links": [
+        "https://github.com/AdnNyx/RupiahDetection/commit/5dbbe277fe9fff30c03343c42cda957f2a5afac3",
+        "https://github.com/AdnNyx/RupiahDetection"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Публичный код GitHub, YOLOv11n"
+    },
+    {
+      "id": "3bac107c7a48eb2b",
+      "title": "Anti-fraud Agent — анализ подозрительных сообщений",
+      "section": "Прикладные инструменты",
+      "body": [
+        "Открытый RAG-помощник позволяет оценивать подозрительные сообщения и ссылки, выдавая предполагаемый уровень риска, тип мошенничества и советы. Точность не проверялась; не заменяет официальные службы."
+      ],
+      "links": [
+        "https://github.com/zhengxinjava-cpu/anti-fraud-agent"
+      ],
+      "notes": [],
+      "date": "2026-11-26",
+      "availability": "Публичный исходный код; не проверена точность оценок риска"
+    },
+    {
+      "id": "2146ec65183579e5",
+      "title": "VINO — извлечение признаков для 3D",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Опубликованы код, предварительно обученные веса и примеры извлечения признаков для задач трехмерного восприятия. Код предобучения пока не опубликован."
+      ],
+      "links": [
+        "https://github.com/AdrianKruse/VINO/commit/16c0c5cbb74bcd92ed11a07773e9b590deb2d4d2",
+        "https://github.com/AdrianKruse/VINO/blob/main/README.md"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Код извлечения признаков, оценок и веса; код предобучения еще не выпущен"
+    },
+    {
+      "id": "dfec39dfac3d7108",
+      "title": "GameWM — видеомодели для игровых миров",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Опубликован код исследовательской системы, связывающей игровой движок и видеомодель для интерактивных игр. Веса BD-моделей доступны, AR и DMD были обещаны позже."
+      ],
+      "links": [
+        "https://github.com/hebing-sjtu/GameWM/commit/545f767ad663b4db218a30bbb7cdc3d65b11748a",
+        "https://api.github.com/repos/hebing-sjtu/GameWM",
+        "https://github.com/hebing-sjtu/GameWM/commit/04fcd7b285dd532bcb86440358379ee8ffa19664"
+      ],
+      "notes": [],
+      "date": "2026-11-19",
+      "availability": "Код и веса BD-моделей; AR и DMD заявлены на будущее"
+    },
+    {
+      "id": "97647aa0b0a951c5",
+      "title": "L3G-World — генерация интерактивных миров",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Исследователи выпустили код и чекпоинты системы генерации 3D-миров в реальном времени с памятью на основе латентных 3D-гауссиан."
+      ],
+      "links": [
+        "https://github.com/cvlab-kaist/L3G-World/commit/ec1d7c73f27e545602b261fc7998213fbb0849ed",
+        "https://api.github.com/repos/cvlab-kaist/L3G-World"
+      ],
+      "notes": [],
+      "date": "2026-11-28",
+      "availability": "Код и чекпоинты в публичном проекте"
+    },
+    {
+      "id": "80035bdc613e5711",
+      "title": "PixelMatte — выделение объектов с прозрачностью",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Выпущены код инференса и оценки и два чекпоинта метода высокоточного матирования на основе диффузионных трансформеров в пиксельном пространстве."
+      ],
+      "links": [
+        "https://github.com/White-YC/pixelmatte/commit/b665e0ca0aeddd1ce4b04474485f8bc2e33ac304",
+        "https://github.com/White-YC/pixelmatte/commit/5ae9303254ce9cbebf949cced8dabaf46c78ed43",
+        "https://api.github.com/repos/White-YC/pixelmatte"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Публичные код инференса и оценки, два чекпоинта Hugging Face"
+    },
+    {
+      "id": "e0688292e363b602",
+      "title": "Eye Contact Studio — коррекция взгляда в видео",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Открытый инструмент для локальной GPU-коррекции направления взгляда в записанном видео на базе NVIDIA Maxine и FFmpeg."
+      ],
+      "links": [
+        "https://api.github.com/repos/WasiqShahzad/eye-contact-studio"
+      ],
+      "notes": [],
+      "date": "2026-11-28",
+      "availability": "Код для локального запуска с GPU NVIDIA"
+    },
+    {
+      "id": "1e5665ef82c6044c",
+      "title": "Suno Visuals — видео к музыке",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "В Suno появилась возможность превратить песню в видеоклип, видео с текстом или визуальный мир для музыки. Доступ на веб-сайте, iOS и Android."
+      ],
+      "links": [
+        "https://suno.com/release-notes/visuals"
+      ],
+      "notes": [],
+      "date": "2026-11-17",
+      "availability": "Web, iOS, Android"
+    },
+    {
+      "id": "fb6820113acd2b61",
+      "title": "HeyGen Avatar 6 — выразительные цифровые аватары",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "HeyGen представила модель аватаров, которая, по словам разработчика, учитывает сценарий и согласует с ним эмоции, жесты и выражения лица. Тариф доступа не установлен."
+      ],
+      "links": [
+        "https://www.heygen.com/"
+      ],
+      "notes": [],
+      "date": "2026-11-17",
+      "availability": "HeyGen; конкретный тариф не установлен"
+    },
+    {
+      "id": "1d4c34136e296d87",
+      "title": "Pika Enact — интерактивная постановка видео",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Исследовательская демонстрация позволяет взаимодействовать с виртуальными актерами, перестраивать сцены и управлять камерой в реальном времени. Публичный доступ не подтвержден."
+      ],
+      "links": [
+        "https://pika.art/blog/pika-enact"
+      ],
+      "notes": [],
+      "date": "2026-11-18",
+      "availability": "Исследовательская демонстрация, публичный доступ к инструменту не установлен"
+    },
+    {
+      "id": "b194b84a646e73ab",
+      "title": "OpenMotion — агентный видеоредактор",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Открытый проект объединяет референсные видео, материалы бренда и агентный монтаж в редактируемом видеопроекте с экспортом MP4."
+      ],
+      "links": [
+        "https://github.com/nexu-io/open-design/discussions/9538"
+      ],
+      "notes": [],
+      "date": "2026-11-18",
+      "availability": "Открытый код; проект можно редактировать и экспортировать MP4"
+    },
+    {
+      "id": "4032b32e7f82eff8",
+      "title": "MAGI-2 — генерация длинных видеороликов со звуком",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Sand.ai объявила запуск модели, генерирующей до 30 секунд видео 1080p при 25 кадрах/с с собственным звуком, референсами из изображений, видео и аудио, управлением таймлайном и редактированием. Открытый код был обещан позже."
+      ],
+      "links": [
+        "https://sand.ai/blog/magi-2"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Запуск модели объявлен; открытие исходников обещано позднее."
+    },
+    {
+      "id": "43ccb334e9689a2f",
+      "title": "Gemini — генерация GIF",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Началось развертывание функции создания коротких зацикленных GIF длительностью около трех секунд по тексту, изображениям или видео. Доступность зависит от региона и тарифа."
+      ],
+      "links": [
+        "https://x.com/GeminiApp/status/2123813017855103449",
+        "https://support.google.com/gemini/answer/16126339"
+      ],
+      "notes": [],
+      "date": "2026-11-20",
+      "availability": "Постепенное развёртывание; доступность зависит от региона и плана."
+    },
+    {
+      "id": "1010f2c705c70b86",
+      "title": "RD Flow 64 — генерация пиксельных спрайтов",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Автор представил модель на 271 млн параметров для пиксельной графики 64×64 с точными палитрами и прозрачностью. Доступна демонстрация."
+      ],
+      "links": [
+        "https://retrodiffusion.ai/blog/rd-flow-64-technical-report"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Доступна демонстрация модели на странице разработчика."
+    },
+    {
+      "id": "fe01733ae3fbf7f5",
+      "title": "VibeVideoAgent — обратная связь для генерации видео",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Открытый набор MCP-инструментов позволяет кодинг-агенту оценить видимое и слышимое в черновике видео, изменить исходник и повторно проверить результат рендера в нужном месте."
+      ],
+      "links": [
+        "https://github.com/Kling-Keye/VibeVideoAgent",
+        "https://github.com/Kling-Keye/VibeVideoAgent/commit/857923b4a8f2e02d4136728bea8369caf4b090a0"
+      ],
+      "notes": [],
+      "date": "2026-11-26",
+      "availability": "Публичный код и инструкции; для работы нужен совместимый кодинг-агент."
+    },
+    {
+      "id": "663c9bc3b0c74fb2",
+      "title": "MacSplat — локальная реконструкция 3D-сцен",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Автор представил бесплатное приложение для Apple Silicon и macOS 26+: оно строит Gaussian Splat по фото или видео и разбивает крупные сцены на части, помещающиеся в оперативную память."
+      ],
+      "links": [
+        "https://www.reddit.com/r/GaussianSplatting/comments/1y6cn9f/i_made_the_fastest_gs_studio_on_macos/"
+      ],
+      "notes": [],
+      "date": "2026-11-26",
+      "availability": "Бесплатное приложение для Apple Silicon, macOS 26+ по сообщению автора."
+    },
+    {
+      "id": "fd10a8b48a4887ce",
+      "title": "Kimo — локальный видеоредактор Android",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "В публичном проекте заявлены локальное шумоподавление речи, субтитры на Hindi, English и Hinglish и озвучивание без интернета. Сборка приложения не проверялась."
+      ],
+      "links": [
+        "https://github.com/Shubhjn4357/Kimo",
+        "https://github.com/Shubhjn4357/Kimo/commit/09d746dfc85c901a704c32b976ac1f30a03bf6ba"
+      ],
+      "notes": [],
+      "date": "2026-11-28",
+      "availability": "Публичный проект Android; сборка и функции не тестировались."
+    },
+    {
+      "id": "b637fc197d79e841",
+      "title": "Plan4D — прогнозирование динамических 3D-сцен",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Исследовательская система превращает наблюдаемую сцену и текстовое описание действия в продолжение видео и динамический трехмерный мир. Опубликованы код и ссылки на чекпоинты."
+      ],
+      "links": [
+        "https://github.com/AMAP-ML/plan4d",
+        "https://github.com/AMAP-ML/plan4d/commit/ab7d1c57dd8a8ca1a929250fc64e1d345212b6b9"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Исследовательский код и ссылки на чекпоинты; не коммерческий сервис."
+    },
+    {
+      "id": "7dfb4818cf141daf",
+      "title": "NoPeWorld — контроль столкновений в моделях миров",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Опубликованы код, обученные модули для шести моделей миров и набор NoPeBench. Небольшой модуль использует скрытые состояния модели, чтобы прогнозировать столкновения и корректировать команды движения."
+      ],
+      "links": [
+        "https://github.com/yuhangdai427/NoPeWorld"
+      ],
+      "notes": [],
+      "date": "2026-11-21",
+      "availability": "Открытый код, модули и датасет"
+    },
+    {
+      "id": "857813d777393997",
+      "title": "LingBot-Map 2.0 — потоковая 3D-реконструкция",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Выпущен код потокового инференса и базовая геометрическая модель. В исследовании предложено уточнение пространственной памяти по историческим данным, но эта возможность GCR не входит в опубликованную базовую модель."
+      ],
+      "links": [
+        "https://github.com/Robbyant/lingbot-map-v2",
+        "https://technology.robbyant.com/lingbot-map-v2"
+      ],
+      "notes": [],
+      "date": "2026-11-21",
+      "availability": "Код причинного streaming inference и базовая модель без GCR; реконсолидирование в исследовании"
+    },
+    {
+      "id": "530eb46a0c934c6a",
+      "title": "dflow_2b 0.215 preview — поддержка структурированной раскладки",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "В предварительной версии генератора изображений появилась поддержка промптов раскладки MOSS-Image и редактируемых черновиков с внутренним преобразованием. Веса остались прежними."
+      ],
+      "links": [
+        "https://huggingface.co/data-archetype/dflow_2b/commits/main",
+        "https://huggingface.co/data-archetype/dflow_2b/blob/main/RELEASES.md"
+      ],
+      "notes": [],
+      "date": "2026-11-21",
+      "availability": "Исследовательское preview Hugging Face"
+    },
+    {
+      "id": "07b7aa8e63831233",
+      "title": "DyLoMo-DiT — исследовательская модель изображений",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Опубликованы код инференса и промежуточные веса генератора изображений: 15,48 млрд параметров, 1,05 млрд активны на токен изображения. Это предварительный чекпоинт, не финальная модель."
+      ],
+      "links": [
+        "https://huggingface.co/papers/2611.30844",
+        "https://huggingface.co/OneCreamBox/DyLoMo-DiT-T2I-Preview"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Промежуточные веса research preview, не готовая модель"
+    },
+    {
+      "id": "0bdbac14291bd3ee",
+      "title": "Papercraft — навык создания бумажных миров",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Открытый навык обучает агентов программирования создавать игры, интерактивные сцены, веб-страницы, анимации и видео в стилистике объемных бумажных моделей."
+      ],
+      "links": [
+        "https://github.com/xikhar/papercraft/commit/57c4c93a1f3b2743066b6ed41094d1bcbb69c3b5"
+      ],
+      "notes": [],
+      "date": "2026-11-21",
+      "availability": "Публичный исходный код навыка"
+    },
+    {
+      "id": "2cc6dbce16752387",
+      "title": "ComfyUI AlphaFace — замена лица с маскированием",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Опубликован узел ComfyUI для замены лица с семантической маской и обработкой перекрытий через ONNX. Использует существующую модель AlphaFace, а не новую модель."
+      ],
+      "links": [
+        "https://github.com/freddiehdxd/ComfyUI-AlphaFace"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Публичный исходный код узла ComfyUI"
+    },
+    {
+      "id": "72da8e8bd1c828bc",
+      "title": "AlphaAnything — генерация изображений с альфа-каналом",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Опубликованы код, данные обучения и чекпоинты метода расширения RGB-генераторов до RGBA. Позволяет генерировать и извлекать элементы с прозрачным фоном для последующей композиции."
+      ],
+      "links": [
+        "https://github.com/WLuLi/AlphaAnything"
+      ],
+      "notes": [],
+      "date": "2026-11-22",
+      "availability": "Открытый код и чекпоинты"
+    },
+    {
+      "id": "82f45b1a56cb59a9",
+      "title": "Head Anything — согласованная реконструкция 3D-головы",
+      "section": "Изображения, видео и 3D",
+      "body": [
+        "Исследователи представили метод совместной генерации трехмерных моделей головы по нескольким снимкам с разными ракурсами и выражениями. Код и веса обещаны позже; пока это демонстрация."
+      ],
+      "links": [
+        "https://arxiv.cnoctave.top/abs/2611.31143?context=cs",
+        "https://kocasariumut.github.io/HeadAnything/"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Исследовательская демонстрация; код и веса обещаны позже"
+    },
+    {
+      "id": "c1f6ee3bddc95283",
+      "title": "GreenVLA 2.0 — модель управления роботами",
+      "section": "Робототехника",
+      "body": [
+        "Сбер продемонстрировал робототехнические платформы на собственной модели GreenVLA 2.0. Это демонстрация исследовательской разработки; открытые веса версии 2.0 не подтверждены."
+      ],
+      "links": [
+        "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=113cd664-9c82-44b0-bd75-65a06328c2cb&regionID=50&type=NEWS"
+      ],
+      "notes": [
+        "Не выдавать доступность весов первого GreenVLA за выпуск 2.0"
+      ],
+      "date": "2026-11-26",
+      "availability": "Исследовательская модель продемонстрирована в роботах; публичные веса именно 2.0 не установлены"
+    },
+    {
+      "id": "2f8b3eed6340a508",
+      "title": "ASRock RBK-100 — комплект для робототехники",
+      "section": "Робототехника",
+      "body": [
+        "Представлена платформа с локальными ИИ-вычислениями, камерой глубины, парой шестикоординатных роботизированных рук и AiRoboStarter. Дата продаж и цена не подтверждены."
+      ],
+      "links": [
+        "https://www.asrockind.com/ja-jp/article/326"
+      ],
+      "notes": [],
+      "date": "2026-11-24",
+      "availability": "Анонс платформы; фактическое начало продаж и цена не установлены"
+    },
+    {
+      "id": "1888f19494b28259",
+      "title": "Silero VAD 6.3 — новые модели детекции речи",
+      "section": "Голос и звук",
+      "body": [
+        "Вышли обновленные модели на 8 и 16 кГц с прежними именами файлов, входами, выходами и API. Можно заменить модели в существующем приложении без изменения интерфейса."
+      ],
+      "links": [
+        "https://github.com/snakers4/silero-vad/releases/tag/v6.3"
+      ],
+      "notes": [],
+      "date": "2026-11-23",
+      "availability": "Публичный GitHub-релиз, drop-in replacement"
+    },
+    {
+      "id": "24188a405912a092",
+      "title": "GigaAM v4 — потоковое распознавание речи",
+      "section": "Голос и звук",
+      "body": [
+        "Сбер выпустил открытое поколение моделей распознавания речи с поддержкой русского и английского языков, потоковой обработки и ONNX. Код и веса доступны под MIT."
+      ],
+      "links": [
+        "https://giga.chat/blog/posts/giga-am-v4",
+        "https://huggingface.co/ai-sage/GigaAM-v4/commits/main"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Открытая модель MIT, веса и код доступны."
+    },
+    {
+      "id": "0ab7ca38b57b663e",
+      "title": "GigaAM Multilingual v2 — распознавание речи на 21 языке",
+      "section": "Голос и звук",
+      "body": [
+        "Сбер выпустил многоязычную модель с потоковым распознаванием, выбором языка и поддержкой ONNX. Веса и код доступны под MIT."
+      ],
+      "links": [
+        "https://giga.chat/blog/posts/giga-am-v4",
+        "https://huggingface.co/ai-sage/GigaAM-Multilingual-v2/commits/main"
+      ],
+      "notes": [],
+      "date": "2026-11-27",
+      "availability": "Открытая модель MIT, веса и код доступны."
+    },
+    {
+      "id": "43328e475a0a7215",
+      "title": "ComfyUI Inworld Voice Isolator — изоляция речи",
+      "section": "Голос и звук",
+      "body": [
+        "Опубликованы узлы для выделения голоса и сохранения обработанного аудио в WAV, FLAC и MP3 в ComfyUI."
+      ],
+      "links": [
+        "https://github.com/Oyaabuun/ComfyUI-Inworld-Voice-Isolator",
+        "https://github.com/Oyaabuun/ComfyUI-Inworld-Voice-Isolator/commit/2da56f28a096c6f4c08a8a44c094cba16e1a4d49"
+      ],
+      "notes": [],
+      "date": "2026-11-22",
+      "availability": "Публичный код для ComfyUI."
+    }
+  ]
+}
