@@ -1,10 +1,45 @@
 (() => {
   const siteRoot = new URL('.', document.currentScript.src);
-  const rows = [...document.querySelectorAll('.row')];
+  const searchForm = document.querySelector('.search');
+  searchForm.hidden = false;
+  document.querySelectorAll('[data-share]').forEach(group => {
+    const link = group.querySelector('.permalink');
+    const copy = group.querySelector('[data-copy]');
+    const share = group.querySelector('[data-native-share]');
+    const fallback = group.querySelector('[data-share-url]');
+    const status = group.querySelector('.share-status');
+    function selectLink() {
+      fallback.hidden = false;
+      fallback.focus();
+      fallback.select();
+      status.textContent = 'Скопируйте выделенный адрес.';
+    }
+    copy.hidden = false;
+    copy.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(link.href);
+        status.textContent = 'Ссылка скопирована.';
+        fallback.hidden = true;
+      } catch {
+        selectLink();
+      }
+    };
+    if (navigator.share) {
+      share.hidden = false;
+      share.onclick = async () => {
+        try {
+          await navigator.share({ title: share.dataset.title, url: link.href });
+        } catch (error) {
+          if (error.name !== 'AbortError') selectLink();
+        }
+      };
+    }
+  });
+  const rows = [...document.querySelectorAll('#rows .row')];
   if (!rows.length) return;
   const get = id => document.getElementById(id);
   const params = new URLSearchParams(location.search);
-  const search = document.querySelector('.search input');
+  const search = searchForm.elements.q;
   const panel = get('panel'), filters = get('filters');
   const controls = ['topic', 'from', 'to'];
   let limit = 12, fullText = {};
@@ -16,6 +51,7 @@
     filters.setAttribute('aria-expanded', String(open));
   }
   showPanel(controls.some(id => get(id).value));
+  filters.hidden = false;
   filters.onclick = () => showPanel(panel.hidden);
   function render(sync = false) {
     const query = normalize(search.value.trim());
@@ -43,7 +79,7 @@
   }
   function change() { limit = 12; render(true); }
   search.oninput = change;
-  document.querySelector('.search').onsubmit = e => { if(location.pathname === siteRoot.pathname) { e.preventDefault(); change(); get('feed').scrollIntoView(); } };
+  searchForm.onsubmit = e => { if(location.pathname === siteRoot.pathname) { e.preventDefault(); change(); get('feed').scrollIntoView(); } };
   controls.forEach(id => get(id).onchange = change);
   get('clear').onclick = () => { controls.forEach(id => get(id).value = ''); search.value = ''; change(); };
   get('more').onclick = () => { limit += 12; render(); };
