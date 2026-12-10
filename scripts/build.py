@@ -199,7 +199,8 @@ def write_sources(site, news, story_order):
         site.page(route, host, f'Новости AutoDigest со ссылками на {host}.', body,
                   active='Источники', schema={'@type': 'CollectionPage', 'name': host})
 
-    description = 'Число новостей со ссылкой на каждый сайт. Несколько ссылок на один сайт в одной новости учитываются один раз.'
+    description = ('Считаем новости по ссылкам в разделе «Первоисточники» каждой карточки. '
+                   'Каждый указанный там сайт получает один зачёт за новость, даже если на него ведут несколько ссылок.')
     body = (site.crumbs('Источники') + '<h1>Источники</h1>'
             + f'<p class="intro">{description}</p><div class="topicgrid">{"".join(cards)}</div>')
     site.page('sources/', 'Источники', description, body, active='Источники',

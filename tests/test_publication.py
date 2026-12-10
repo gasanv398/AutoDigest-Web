@@ -110,6 +110,27 @@ class Publication(unittest.TestCase):
         result = build(self.repo, **env)
         self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_source_counts_use_only_card_links(self):
+        story = {
+            'id': '1234567890abcdef', 'title': 'Тест источников', 'date': '2099-12-01',
+            'section': 'Инструменты', 'availability': 'Открытый доступ', 'notes': [],
+            'body': ['См. также https://mentioned.example/ в тексте.'],
+            'links': ['https://cited.example/release', 'https://www.cited.example/docs',
+                      'https://second.example/details'],
+        }
+        for day, entries in [('01', [story]), ('02', [{'ref': story['id']}])]:
+            date = f'2099-12-{day}'
+            issue = dict(start=date, end=date, note='', news=entries)
+            (self.repo / 'content' / f'{date}_{date}.json').write_text(json.dumps(issue))
+        self.assert_build()
+        directory = self.dist / 'sources'
+        index = (directory / 'index.html').read_text()
+        for host in ('cited.example', 'second.example'):
+            self.assertIn(f'{host}<small>1</small>', index)
+            self.assertEqual(Page((directory / host / 'index.html').read_text()).feed_rows, [story['id']])
+        self.assertNotIn('mentioned.example', index)
+        self.assertFalse((directory / 'mentioned.example').exists())
+
     def test_archive_through_http(self):
         copied = self.work / 'http' / BASE.strip('/')
         copytree(self.dist, copied)
