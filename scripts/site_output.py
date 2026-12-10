@@ -169,7 +169,7 @@ class Site:
             )
         nav = []
         for label, destination in (
-            ('Лента', '#feed'), ('Рубрики', 'topics/'), ('Архив', 'archive/'),
+            ('Лента', '#feed'), ('Рубрики', 'topics/'), ('Источники', 'sources/'), ('Архив', 'archive/'),
             ('Аналитика', 'analysis/'), ('О проекте', 'about/'),
         ):
             current = ' class="current"' if label == active else ''

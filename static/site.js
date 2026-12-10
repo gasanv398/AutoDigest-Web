@@ -79,7 +79,7 @@
   }
   function change() { limit = 12; render(true); }
   search.oninput = change;
-  searchForm.onsubmit = e => { if(location.pathname === siteRoot.pathname) { e.preventDefault(); change(); get('feed').scrollIntoView(); } };
+  searchForm.onsubmit = e => { if(location.pathname === siteRoot.pathname || location.pathname.startsWith(new URL('sources/', siteRoot).pathname)) { e.preventDefault(); change(); get('feed').scrollIntoView(); } };
   controls.forEach(id => get(id).onchange = change);
   get('clear').onclick = () => { controls.forEach(id => get(id).value = ''); search.value = ''; change(); };
   get('more').onclick = () => { limit += 12; render(); };

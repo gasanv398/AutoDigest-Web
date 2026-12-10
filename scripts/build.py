@@ -2,11 +2,11 @@
 
 import hashlib
 import json
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 from shutil import copytree, rmtree
 from tempfile import TemporaryDirectory
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 from analysis_pages import write_analysis
 from catalog import load_catalog
@@ -175,6 +175,37 @@ def write_topics(site, counts, news, story_order):
                   schema={'@type': 'CollectionPage', 'name': topic})
 
 
+def source_domains(article):
+    hosts = {(urlsplit(url).hostname or '').lower().rstrip('.').removeprefix('www.')
+             for url in article['links']}
+    return {'github.com' if host == 'api.github.com' else host for host in hosts if host}
+
+
+def write_sources(site, news, story_order):
+    stories = defaultdict(list)
+    for key in story_order:
+        for host in source_domains(news[key]):
+            stories[host].append(key)
+
+    cards = []
+    for host in sorted(stories, key=lambda host: (-len(stories[host]), host)):
+        ids = stories[host]
+        route = f'sources/{quote(host, safe="")}/'
+        cards.append(f'<a class="topic" href="{site.path(route)}">{esc(host)}<small>{len(ids)}</small></a>')
+        topics = sorted({topic for key in ids for topic in tags(news[key])})
+        body = (site.crumbs(host, ('Источники', 'sources/')) + f'<h1>{esc(host)}</h1>'
+                + f'<p class="intro">Новостей со ссылкой на этот источник: {len(ids)}</p>'
+                + feed(site, ids, news, topics, 'Новости источника'))
+        site.page(route, host, f'Новости AutoDigest со ссылками на {host}.', body,
+                  active='Источники', schema={'@type': 'CollectionPage', 'name': host})
+
+    description = 'Число новостей со ссылкой на каждый сайт. Несколько ссылок на один сайт в одной новости учитываются один раз.'
+    body = (site.crumbs('Источники') + '<h1>Источники</h1>'
+            + f'<p class="intro">{description}</p><div class="topicgrid">{"".join(cards)}</div>')
+    site.page('sources/', 'Источники', description, body, active='Источники',
+              schema={'@type': 'CollectionPage', 'name': 'Источники'})
+
+
 def write_archive(site, issues, news, counts):
     entries = []
     for key, issue in issues.items():
@@ -316,6 +347,7 @@ def build():
         copytree(ROOT / 'static', output)
         write_home(site, latest, issues[latest], news, story_order, counts)
         write_topics(site, counts, news, story_order)
+        write_sources(site, news, story_order)
         write_archive(site, issues, news, counts)
         write_news(site, news, issues, story_issues, counts)
         write_about(site)
