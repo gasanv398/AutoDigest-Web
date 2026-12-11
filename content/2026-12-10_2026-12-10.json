@@ -1,0 +1,436 @@
+{
+  "end": "2026-12-10",
+  "start": "2026-12-10",
+  "note": "Полный охват подтверждён для 1 из 17 источников. Источников с частичным доступом — 16. Ограничение запросов (HTTP 429) зафиксировано у venturebeat.",
+  "news": [
+    {
+      "title": "Claude Duet вышел из предварительного доступа",
+      "section": "Агенты и помощники",
+      "date": "2026-12-10",
+      "body": [
+        "Anthropic убрала лист ожидания для Claude Duet: помощник может готовить сводки и черновики по подключённым сервисам даже после выхода пользователя из приложения. Новый доступ заявлен более чем в 150 странах."
+      ],
+      "availability": "iOS, Android, macOS и веб; ЕЭЗ, Великобритания и Швейцария пока исключены.",
+      "notes": [],
+      "links": [
+        "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+      ]
+    },
+    {
+      "title": "Gemini в Chrome научился применять сохранённые навыки автоматически",
+      "section": "Агенты и помощники",
+      "date": "2026-12-10",
+      "body": [
+        "Chrome может подобрать сохранённый навык по запросу и открытой странице. Теперь к навыку можно добавить файлы с примерами, а новую инструкцию составить в чате. Автоматический выбор отдельно отключается для каждого навыка."
+      ],
+      "availability": "Постепенное развёртывание в настольном Chrome там, где уже доступен Gemini.",
+      "notes": [],
+      "links": [
+        "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+      ]
+    },
+    {
+      "title": "Gemini Transcribe 1 принимает записи до восьми часов",
+      "section": "Голос и звук",
+      "date": "2026-12-10",
+      "body": [
+        "Google выпустила модель для расшифровки готовых аудиозаписей. Она даёт временные метки на уровне слов, а на записях короче 15 минут может различать до восьми говорящих."
+      ],
+      "availability": "Gemini API и Google AI Studio; для организаций также Gemini for business.",
+      "notes": [],
+      "links": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ]
+    },
+    {
+      "title": "Gemini Transcribe Live 1 распознаёт речь в реальном времени",
+      "section": "Голос и звук",
+      "date": "2026-12-10",
+      "body": [
+        "Модель Google выдаёт расшифровку по мере поступления звука. Разработчик может передать до тысячи терминов для подсказки написания имён и жаргона."
+      ],
+      "availability": "Gemini API, Google AI Studio и Gemini for business.",
+      "notes": [],
+      "links": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ]
+    },
+    {
+      "title": "Dexter-1 0.8B — открытая модель управления мышью по изображению экрана",
+      "section": "Модели",
+      "date": "2026-12-10",
+      "body": [
+        "Steelman Labs открыла веса Dexter-1 и опубликовала компоненты запуска. Модель принимает изображение интерфейса и указание, затем предлагает движение мыши, нажатие, прокрутку или перетаскивание."
+      ],
+      "availability": "Открытые веса и код клиента и сервера; производительность зависит от оборудования.",
+      "notes": [],
+      "links": [
+        "https://github.com/Steelman-Labs/dexter/tree/92e4d53e40e5eaf059d5b615927f03422083dc7c",
+        "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+      ]
+    },
+    {
+      "title": "Meta расширила набор бизнес-интеграций Muse",
+      "section": "Интеграции",
+      "date": "2026-12-10",
+      "body": [
+        "Meta объявила семь интеграций Muse, включая Adobe, HubSpot, Hootsuite и Zendesk. Подключение помогает работать с данными клиентов и рекламы из одного места. Интеграция Airtable была обозначена как предстоящая."
+      ],
+      "availability": "Доступность отдельных коннекторов зависит от страны и аккаунта.",
+      "notes": [],
+      "links": [
+        "https://www.facebook.com/business/news/more-ways-to-grow-your-small-business-with-muse"
+      ]
+    },
+    {
+      "title": "Sunflower Mail сортирует входящие и помогает писать ответы",
+      "section": "Приложения и сервисы",
+      "date": "2026-12-10",
+      "body": [
+        "Sunflower выделяет важное во входящих и предлагает черновики ответов. Помощник также может кратко пересказать длинную переписку и отметить письма с задачами."
+      ],
+      "availability": "Публичный выпуск для iPhone и iPad; на старте поддерживается Gmail.",
+      "notes": [],
+      "links": [
+        "https://apps.apple.com/us/app/sunflower-mail/id6738125610",
+        "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+      ]
+    },
+    {
+      "title": "Instinct заработал в Google Messages через RCS",
+      "section": "Интеграции",
+      "date": "2026-12-10",
+      "body": [
+        "Пользователи в США могут общаться с ИИ-помощником Instinct через Google Messages. Отдельное приложение не требуется; в новом чате используется уже настроенный помощник."
+      ],
+      "availability": "На старте только США; нужен доступ к Instinct.",
+      "notes": [],
+      "links": [
+        "https://x.com/noahrshinn/status/2130797487413998012",
+        "https://www.androidauthority.com/google-messages-adds-instinct-ai-assistant-3745107/"
+      ]
+    },
+    {
+      "title": "WhiteDictate распознаёт диктовку на Mac локально",
+      "section": "Голос и звук",
+      "date": "2026-12-10",
+      "body": [
+        "WhiteDictate использует Parakeet на Apple Silicon, показывает текст при диктовке и вставляет его в активное поле. Приложение также умеет сохранять заметки в Markdown."
+      ],
+      "availability": "Публичная сборка macOS; локальный режим относится к распознаванию речи.",
+      "notes": [],
+      "links": [
+        "https://github.com/AnbumathiVendan/WhiteDictate/blob/0b1875227d9607b11da24216a64e4469e930c27c/README.md",
+        "https://github.com/AnbumathiVendan/WhiteDictate/commit/8dcbf1527245b3ed123385b785e5918cb6fa089f"
+      ]
+    },
+    {
+      "title": "OfflineGPT Standalone 3.2.5 открыл часть кода Android-приложения",
+      "section": "Локальные модели",
+      "date": "2026-12-10",
+      "body": [
+        "Авторы опубликовали 18 выбранных исходных файлов и шесть проверочных наборов для исследования локальной обработки. Выпуск также добавил ручную проверку обновлений."
+      ],
+      "availability": "Публичный APK; раскрыта только часть исходников.",
+      "notes": [],
+      "links": [
+        "https://github.com/CodeAlpCH/OfflineGPT-Standalone/releases/tag/v3.2.5"
+      ]
+    },
+    {
+      "title": "MaskMango обновил локальное скрытие данных на сканах",
+      "section": "Приватность",
+      "date": "2026-12-10",
+      "body": [
+        "Браузерный инструмент обрабатывает фотографии и PDF на устройстве. В версиях 0.5.0–0.5.6 автор обновил распознавание и маскирование документов, в том числе сложных сканов."
+      ],
+      "availability": "Публичные исходники и веб-инструмент.",
+      "notes": [
+        "Перед передачей файла нужно просмотреть, всё ли скрыто."
+      ],
+      "links": [
+        "https://github.com/venkatarangan/maskmango/blob/f33f69141f3eaa708412e883e89f2a5c01c31dcd/README.md",
+        "https://github.com/venkatarangan/maskmango/commit/17a6ea3eec1e8bd351734adb2fa60a190f7b4bbb"
+      ]
+    },
+    {
+      "title": "Cliptorx выпустил бета-версию агента для нарезки видео",
+      "section": "Изображения и видео",
+      "date": "2026-12-10",
+      "body": [
+        "Открытый движок принимает видео и умеет выделять фрагменты для дальнейшего монтажа. Версия 0.3.0 beta.4 доступна в репозитории; автор описал локальную обработку с подключаемым агентом."
+      ],
+      "availability": "Публичная бета, требует настройки среды и агента.",
+      "notes": [],
+      "links": [
+        "https://github.com/Shraddhariyer/cliptorx/blob/222683b562b01e460700015b1139b2c8f9620c96/README.md",
+        "https://github.com/Shraddhariyer/cliptorx/commit/65af153ad4dc24fef905195b0db1e6a92fe25c82"
+      ]
+    },
+    {
+      "title": "ArsGuard — локальный классификатор недоверенных инструкций",
+      "section": "Приватность",
+      "date": "2026-12-10",
+      "body": [
+        "Автор опубликовал описание фильтра для агентных систем: классификатор проверяет входной текст на русском, английском и испанском. Модель работает на CPU; результаты автор рекомендует проверять отдельно для каждого языка."
+      ],
+      "availability": "Опубликованы описание и ссылка на модель; фильтр не заменяет контроль действий агента.",
+      "notes": [],
+      "links": [
+        "https://habr.com/ru/articles/1118430/"
+      ]
+    },
+    {
+      "title": "Опубликован стенд запуска Qwen4 на RTX 3080 с 10 ГБ",
+      "section": "Локальные модели",
+      "date": "2026-12-10",
+      "body": [
+        "В одном замере llama.cpp хранение весов в системной памяти дало 67,4 токена/с генерации в одном потоке против 40,2 при обращении к SSD. Автор приводит настройки и отдельно измеряет время чтения промпта."
+      ],
+      "availability": "Публичная методика; результаты одного стенда.",
+      "notes": [],
+      "links": [
+        "https://habr.com/ru/articles/1118458/"
+      ]
+    },
+    {
+      "title": "Разработчик опубликовал способ диагностировать замедление PyTorch после валидации",
+      "section": "Методы",
+      "date": "2026-12-10",
+      "body": [
+        "В эксперименте на AMD Strix Halo время шага увеличивалось даже при пустом наборе валидации. Автор изолировал переход между режимами модели и опубликовал методику воспроизведения и измерения."
+      ],
+      "availability": "Доступны тест и измерения автора; эффект проверен на его конфигурации.",
+      "notes": [],
+      "links": [
+        "https://habr.com/ru/articles/1118474/"
+      ]
+    },
+    {
+      "title": "RouteMind — открытый маршрутизатор локальных моделей",
+      "section": "Локальные модели",
+      "date": "2026-12-10",
+      "body": [
+        "Первый релиз выбирает схему выполнения запроса с учётом качества, задержки и памяти. В репозитории есть прототип диспетчера и проверка структурированных ответов."
+      ],
+      "availability": "Открытый код; часть оценок авторы помечают как экспериментальные.",
+      "notes": [],
+      "links": [
+        "https://github.com/sumanthreddyboyalla01/RouteMind/blob/2d62597b3dfde4f9f906f0380b98a9d0130c161f/README.md",
+        "https://github.com/sumanthreddyboyalla01/RouteMind/commit/020d1c4347d8afc0014e0b42cf08aa03a2ed4e3d"
+      ]
+    },
+    {
+      "title": "Prompts AI Lab опубликовала результаты теста генерации изображений",
+      "section": "Исследовательские инструменты",
+      "date": "2026-12-10",
+      "body": [
+        "В репозитории доступны таблицы для 13 моделей на десяти заданиях, 130 результатов. Сырые результаты позволяют проверить, в каких заданиях модели различались."
+      ],
+      "availability": "Публичные таблицы; выводы ограничены набором заданий.",
+      "notes": [],
+      "links": [
+        "https://github.com/PeterPrompts/ai-lab-benchmarks/blob/3020a9e0267e41b59d6100819a924304b7af2506/README.md",
+        "https://github.com/PeterPrompts/ai-lab-benchmarks/commit/56ebee14bebd5d0419395b3d31e24fb9c5db5ca7"
+      ]
+    },
+    {
+      "title": "Drishti отвечает на вопросы по сканам на хинди и английском",
+      "section": "Поиск и данные",
+      "date": "2026-12-10",
+      "body": [
+        "Прототип сочетает распознавание текста и гибридный поиск. Он подбирает фрагменты визуальных документов, на которых основан ответ; автор указывает поддержку хинди, английского и их смеси."
+      ],
+      "availability": "Публичный код прототипа.",
+      "notes": [],
+      "links": [
+        "https://github.com/ritikyadav9818/Drishti/blob/9b8d211cdf68d34abbbef539bf6b016f81ed1002/README.md",
+        "https://github.com/ritikyadav9818/Drishti/commit/1d441579ccd8d809e206862f6a5b93f88743e600"
+      ]
+    },
+    {
+      "title": "OneContext переносит контекст между ИИ-ассистентами",
+      "section": "Агенты и помощники",
+      "date": "2026-12-10",
+      "body": [
+        "Опубликованы навыки экспорта и импорта контекста в ZIP с JSON и Markdown. Пользователь может проверить, какие настройки, проекты и предпочтения он передаёт в новый сервис."
+      ],
+      "availability": "Публичные исходники и навыки, совместимость зависит от платформы.",
+      "notes": [
+        "Перед передачей проверьте, какие данные попали в архив."
+      ],
+      "links": [
+        "https://github.com/Designer-Mohamed-Abbas/OneContext-Portable-AI-Identity-Cross-Platform-Context-Transfer/blob/3a289a2be1d6bd315de013d648aea93a1f689013/README.ar.md",
+        "https://github.com/Designer-Mohamed-Abbas/OneContext-Portable-AI-Identity-Cross-Platform-Context-Transfer/commit/f520956cba16659de14def3d9f98e4943051b93f"
+      ]
+    },
+    {
+      "title": "CrickPredict — прогнозы и подбор состава для фэнтези-крикета",
+      "section": "Аналитика",
+      "date": "2026-12-10",
+      "body": [
+        "Открытый проект прогнозирует результаты по истории матчей и подбирает состав из игроков с учётом правил фэнтези-лиги. Автор опубликовал методику проверки на последовательности матчей."
+      ],
+      "availability": "Публичная версия 3.0.0; модельная оценка не гарантирует результат матча.",
+      "notes": [],
+      "links": [
+        "https://github.com/utkarrxhh/CrickPredict/blob/e9366cee0be693a6d287f00752c19502ef2c5c26/README.md",
+        "https://github.com/utkarrxhh/CrickPredict/commit/e9366cee0be693a6d287f00752c19502ef2c5c26"
+      ]
+    },
+    {
+      "title": "AI Research & Career Assistant собрал карьерные сценарии в открытом проекте",
+      "section": "Агенты и помощники",
+      "date": "2026-12-10",
+      "body": [
+        "Проект на Google ADK объединяет подбор вакансий, подготовку к интервью и работу с резюме. Опубликованы код и конфигурация контейнеров."
+      ],
+      "availability": "Публичная первая версия; для модели нужна отдельная настройка.",
+      "notes": [],
+      "links": [
+        "https://github.com/ramcharan-21/ai-research-career-assistant/blob/5573c1bd232e0d5b3a006e5fdc646e1c067c5cd7/README.md",
+        "https://github.com/ramcharan-21/ai-research-career-assistant/commit/d16c4ed4dced04898caaf4648889e3e9dedb84e9"
+      ]
+    },
+    {
+      "title": "CareerRadar объединяет поиск вакансий из нескольких источников",
+      "section": "Агенты и помощники",
+      "date": "2026-12-10",
+      "body": [
+        "Открытый сценарий n8n агрегирует вакансии из выбранных сервисов и отправляет результаты в таблицу или Telegram. Нужна настройка собственных интеграций."
+      ],
+      "availability": "Публичный сценарий версии 1.0; доступ к источникам зависит от их условий.",
+      "notes": [],
+      "links": [
+        "https://github.com/itsanaspc/CareerRadar/blob/9fa94ef75a5b3c789a95e11d0b547f04531a4d76/README.md",
+        "https://github.com/itsanaspc/CareerRadar/commit/71929e88fba73f0bbc19199353575e5efa2c1377"
+      ]
+    },
+    {
+      "title": "AI Diary добавил поиск по смыслу и дате в личном журнале",
+      "section": "Приложения и сервисы",
+      "date": "2026-12-10",
+      "body": [
+        "Первая публичная версия дневника ищет записи по смыслу или ключевому слову и ограничивает выдачу по датам. Из результата можно открыть исходную запись."
+      ],
+      "availability": "Публичный код; для развёртывания нужны компоненты из README.",
+      "notes": [],
+      "links": [
+        "https://github.com/kishan9302/ai-diary/blob/ad8705ff154db26e82d77ecaa898e990fc091e47/README.md",
+        "https://github.com/kishan9302/ai-diary/commit/1b5e19af3c80149720ec1ebfc05ee4d19508b38a"
+      ]
+    },
+    {
+      "title": "ScholarForge AI готовит черновики отчётов по источникам",
+      "section": "Поиск и данные",
+      "date": "2026-12-10",
+      "body": [
+        "Открытый прототип собирает инженерный отчёт или черновик статьи по заданию и предоставленным материалам. В проекте доступны исходники и описание развёртывания."
+      ],
+      "availability": "Публичная версия 1.0.0; ссылки и выводы требуют проверки.",
+      "notes": [],
+      "links": [
+        "https://github.com/vaibhav01saxena-dev/ScholarForge-AI/blob/10be0291f7d2fb126f192455683a359453ec3fa3/README.md",
+        "https://github.com/vaibhav01saxena-dev/ScholarForge-AI/commit/10be0291f7d2fb126f192455683a359453ec3fa3"
+      ]
+    },
+    {
+      "title": "TopoGraph Food Vision — стенд для распознавания еды на изображениях",
+      "section": "Изображения и видео",
+      "date": "2026-12-10",
+      "body": [
+        "В открытом экспериментальном проекте можно сопоставлять разметку и сегментацию продуктов, полученные разными моделями, и добавлять ручную разметку."
+      ],
+      "availability": "Открытый исследовательский прототип.",
+      "notes": [],
+      "links": [
+        "https://github.com/juancaradi/topograph-food-vision/blob/a5550092f8f6237af843971398ab39cd1ac41dcb/README.md",
+        "https://github.com/juancaradi/topograph-food-vision/commit/4bfcdb81bff8cb0a448e93ad7654e9c72c125f8d"
+      ]
+    },
+    {
+      "title": "HydroWatch SA показывает аномалии в данных водоснабжения",
+      "section": "Аналитика",
+      "date": "2026-12-10",
+      "body": [
+        "Прототип отмечает аномалии расхода, строит прогноз спроса на воду и показывает возможные утечки. Авторы опубликовали код и ссылку на демонстрацию."
+      ],
+      "availability": "Публичный исследовательский прототип; обнаруженная аномалия не подтверждает утечку.",
+      "notes": [],
+      "links": [
+        "https://github.com/buildwithntiyiso/HydroWatchSA/blob/a079bc6097609d60e00f1a0c72bcd725d5d7b4be/README.md",
+        "https://github.com/buildwithntiyiso/HydroWatchSA/commit/baaca6ebdcef208f3c0abf242d3803e8c4f352a6"
+      ]
+    },
+    {
+      "title": "GEOMETRIA — открытая лаборатория компактных моделей на CPU",
+      "section": "Исследовательские инструменты",
+      "date": "2026-12-10",
+      "body": [
+        "Стенд позволяет сравнивать способы представления и сжатия состояния в небольших сетях. Авторы опубликовали сценарии экспериментов и отдельно описали отрицательные результаты."
+      ],
+      "availability": "Открытый исследовательский код; проверка ограничена задачами стенда.",
+      "notes": [],
+      "links": [
+        "https://github.com/kai9987kai/SONAPSE-SUPERMIX-GEOMETRIA/blob/8121afe9b90d825aa3edff739eef28a852866a01/README.md",
+        "https://github.com/kai9987kai/SONAPSE-SUPERMIX-GEOMETRIA/commit/094db76f602b45ffc3a33b0ac480c26d4b7362cd"
+      ]
+    },
+    {
+      "title": "POLYMORPH открыл симулятор для проверки обобщения моделей",
+      "section": "Исследовательские инструменты",
+      "date": "2026-12-10",
+      "body": [
+        "Исследовательская платформа предлагает процедурные среды, контрольные точки и браузерную лабораторию. Она предназначена для воспроизведения сравнений небольших моделей."
+      ],
+      "availability": "Публичный экспериментальный стенд и файлы моделей.",
+      "notes": [],
+      "links": [
+        "https://github.com/kai9987kai/SONAPSE-SUPERMIX-POLYMORPH/blob/d0feab977c11d4ae95ba790def63722a3d229c2c/README.md",
+        "https://github.com/kai9987kai/SONAPSE-SUPERMIX-POLYMORPH/commit/223656634ce10e24a6ce12bb7b97c075460d2942"
+      ]
+    },
+    {
+      "title": "Открыт прототип оценки запасов для реагирования на бедствия",
+      "section": "Аналитика",
+      "date": "2026-12-10",
+      "body": [
+        "Disaster Inventory Prediction показывает наблюдения о землетрясениях и прогнозы стока на карте, а модель оценивает потребность в запасах. Исходники и тесты доступны."
+      ],
+      "availability": "Демонстрация; оценки не предназначены для оперативных решений без проверки.",
+      "notes": [],
+      "links": [
+        "https://github.com/MSFanai/Disaster-Inventory-Prediction/blob/03a71b2fd3474fd594b0a2207505eb400d32fa3b/README.md",
+        "https://github.com/MSFanai/Disaster-Inventory-Prediction/commit/03a71b2fd3474fd594b0a2207505eb400d32fa3b"
+      ]
+    },
+    {
+      "title": "Mimir опубликовал учебный стек от трансформера до агентного интерфейса",
+      "section": "Разработка",
+      "date": "2026-12-10",
+      "body": [
+        "В репозитории собраны собственная текстовая модель, агентная логика, поиск по сохранённому контексту и веб-интерфейс. Это пример устройства небольшого ИИ-стека."
+      ],
+      "availability": "Публичные исходники; зрелость компонентов различается.",
+      "notes": [],
+      "links": [
+        "https://github.com/shafayat83/Mimir/blob/21f61f923a484c2c3dc21e9066fdf90cbeb074a6/README.md",
+        "https://github.com/shafayat83/Mimir/commit/28535a607034f48b81b3db0fc831f51ea37bb22a"
+      ]
+    },
+    {
+      "title": "FinExtract извлекает открытые банковские сведения в структурированные записи",
+      "section": "Поиск и данные",
+      "date": "2026-12-10",
+      "body": [
+        "Прототип собирает сведения с сайтов, проверяет их структуру и отдаёт их через API. Авторы опубликовали код конвейера и конфигурацию запуска."
+      ],
+      "availability": "Публичный прототип; пригодность данных нужно проверять отдельно.",
+      "notes": [],
+      "links": [
+        "https://github.com/Yinchhay/Cambodia-Bank-Data-Extractor/blob/b6923c165a91aca6093141ca87822d80e24b9f87/README.md",
+        "https://github.com/Yinchhay/Cambodia-Bank-Data-Extractor/commit/b6923c165a91aca6093141ca87822d80e24b9f87"
+      ]
+    }
+  ]
+}
